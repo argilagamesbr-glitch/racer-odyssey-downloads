@@ -33,8 +33,8 @@ Aqui ficam só os arquivos para jogar. O código do jogo não está neste reposi
 
 | Arquivo | SHA-256 |
 |---|---|
-| RacerOdyssey-0.2.207-demo-Windows.exe | `3196786a48fb2f7544608b043e04932b21dee1a841e7856c7d928bf791307959` |
-| RacerOdyssey-0.2.207-demo-Android.apk | `31a9b0f1a00197a7cfe2022d38ba173d142c5a835373d52106704a9c12992ce2` |
+| RacerOdyssey-0.2.347-demo-Windows.exe | `39969d76c7508b751e4c196d4c7e6e3ff3ea38433b4aa263358e3167485765dc` |
+| RacerOdyssey-0.2.347-demo-Android.apk | `e7941a7ae619103a6807264f6460e2883822aa3af9a92dea64ac03731e3e1159` |
 
 Certificado do APK (SHA-256): `50d569411627e931b80804fad0f3ec6547a85861e2816a3b7063878f8b38fe9c`
 
