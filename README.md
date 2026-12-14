@@ -3,7 +3,10 @@
 Página oficial de downloads da **demo grátis** do Racer Odyssey RPG, uma corrida 16-bit pelas cidades do Brasil.
 Aqui ficam só os arquivos para jogar. O código do jogo não está neste repositório.
 
-**Baixe sempre pela aba [Releases](../../releases)** e nunca reenvie cópias modificadas.
+**Baixe sempre por aqui** e nunca reenvie cópias modificadas. Links diretos da versão mais recente:
+
+- PC: https://github.com/argilagamesbr-glitch/racer-odyssey-downloads/releases/latest/download/RacerOdyssey-demo-Windows.exe
+- Android: https://github.com/argilagamesbr-glitch/racer-odyssey-downloads/releases/latest/download/RacerOdyssey-demo-Android.apk
 
 ## O que tem na demo
 
@@ -15,7 +18,7 @@ Aqui ficam só os arquivos para jogar. O código do jogo não está neste reposi
 
 ## Windows (10 ou 11, 64 bits)
 
-1. Baixe `RacerOdyssey-<versão>-demo-Windows.exe`.
+1. Baixe `RacerOdyssey-demo-Windows.exe`.
 2. O Windows pode mostrar **"O Windows protegeu o computador"**, porque o arquivo ainda não tem assinatura digital.
    Clique em **Mais informações** e depois em **Executar assim mesmo**.
    Com o Controle Inteligente de Aplicativos do Windows 11 ligado, o Windows pode bloquear sem oferecer essa opção.
@@ -24,7 +27,7 @@ Aqui ficam só os arquivos para jogar. O código do jogo não está neste reposi
 
 ## Android (8 ou mais novo recomendado)
 
-1. Baixe `RacerOdyssey-<versão>-demo-Android.apk` no celular.
+1. Baixe `RacerOdyssey-demo-Android.apk` no celular.
 2. Ao abrir, permita **Instalar apps desconhecidos** para o navegador ou o gerenciador de arquivos.
 3. O Play Protect pode avisar que o app é desconhecido: escolha **Instalar mesmo assim**.
    O jogo ainda não está na Play Store.
@@ -33,14 +36,14 @@ Aqui ficam só os arquivos para jogar. O código do jogo não está neste reposi
 
 | Arquivo | SHA-256 |
 |---|---|
-| RacerOdyssey-0.2.352-demo-Windows.exe | `12a0487d5c4ade66a56066696a72e6323bb7a9a079fd5d6f5b1230f69f943b2f` |
-| RacerOdyssey-0.2.352-demo-Android.apk | `bb4cd3c3f59cda32e43ff7bd36a422a44c996c04c6beead9709d9c8c5121e95a` |
+| RacerOdyssey-demo-Windows.exe | `12a0487d5c4ade66a56066696a72e6323bb7a9a079fd5d6f5b1230f69f943b2f` |
+| RacerOdyssey-demo-Android.apk | `bb4cd3c3f59cda32e43ff7bd36a422a44c996c04c6beead9709d9c8c5121e95a` |
 
 Certificado do APK (SHA-256): `50d569411627e931b80804fad0f3ec6547a85861e2816a3b7063878f8b38fe9c`
 
-## Bugs, ideias e comunidade
+## Sugestões e comunidade
 
-- Discord: https://discord.gg/keT3gepSza (canal de bugs e de sugestões)
+- Discord: https://discord.gg/keT3gepSza (canal de sugestões)
 - Instagram: https://www.instagram.com/racerodyssey
 
 ## Créditos e licenças
