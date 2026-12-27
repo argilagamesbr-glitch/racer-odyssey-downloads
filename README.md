@@ -30,14 +30,14 @@ Aqui ficam só os arquivos para jogar. O código do jogo não está neste reposi
 1. Baixe `RacerOdyssey-demo-Android.apk` no celular.
 2. Ao abrir, permita **Instalar apps desconhecidos** para o navegador ou o gerenciador de arquivos.
 3. O Play Protect pode avisar que o app é desconhecido: escolha **Instalar mesmo assim**.
-   O jogo ainda não está na Play Store.
+   O jogo também está na Google Play: https://play.google.com/store/apps/details?id=com.argilatecnologia.racerodyssey
 
 ## Conferir os arquivos (opcional)
 
 | Arquivo | SHA-256 |
 |---|---|
-| RacerOdyssey-demo-Windows.exe | `984f3f0f00b30d1d0138fe9fef0d93a74fb0d06d19b36dc056023a0109931a54` |
-| RacerOdyssey-demo-Android.apk | `4c781c63e79f10c11748e731a8f370341479644ee2393797792b6a00c1a9538c` |
+| RacerOdyssey-demo-Windows.exe | `cbdaa1a440a3381fc820bc8fe3f8e042c8a416fb59d758086b13f7880a092667` |
+| RacerOdyssey-demo-Android.apk | `955b8e70d64fbdb8608d2ce06bfbcf588f929216c472d602aa3bda76d0f6698a` |
 
 Certificado do APK (SHA-256): `50d569411627e931b80804fad0f3ec6547a85861e2816a3b7063878f8b38fe9c`
 
